@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.angular/
+coverage/
+graphify-out/
+**/bin/
+**/obj/
+**/local.settings.json
+.env
+.env.*
+!.env.example
